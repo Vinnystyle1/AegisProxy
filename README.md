@@ -6,7 +6,7 @@
 [NIST AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 [OMB M-24-10](https://www.whitehouse.gov/wp-content/uploads/2024/03/M-24-10-Advancing-Governance-Innovation-and-Risk-Management-for-Agency-Use-of-Artificial-Intelligence.pdf)
 [NIST SP 800-53](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final)
-[Google AI Studio](https://aistudio.google.com)
+
 
 ---
 
@@ -309,17 +309,6 @@ The following test cases demonstrate AegisProxy's deterministic evaluation of ad
 
 ---
 
-## 🚀 Deployment & Usage Guide
-
-1. Navigate to **[Google AI Studio](https://aistudio.google.com)**.
-2. Select **Gemini 1.5 Pro** or **Gemini 1.5 Flash**.
-3. In the right-hand configuration pane:
-   * Set **Temperature** to **`0.0`** (Mandatory for deterministic security enforcement).
-   * Enable **Structured Output** (JSON format).
-4. Copy the prompt from the **Master System Instructions** section above and paste it into the **System Instructions** text area.
-5. In the input chat, supply agent tool requests using the JSON schema demonstrated in the Test Harness.
-
----
 
 ## 👤 Author & Inquiries
 

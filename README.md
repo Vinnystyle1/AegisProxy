@@ -1,6 +1,6 @@
 # AegisProxy: Autonomous Agent Runtime Security Gateway & Circuit Breaker
 
-[![Live Interactive Demo]([suspicious link removed])]([suspicious link removed])
+[Live Interactive Demo](https://vinnystyle1.github.io/AegisProxy/)
 
 ### A Zero-Temperature Deterministic Defense Boundary, Anti-Coercion Firewall, and Automated cATO Telemetry Engine for Multi-Agent Systems
 

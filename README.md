@@ -1,5 +1,7 @@
 # AegisProxy: Autonomous Agent Runtime Security Gateway & Circuit Breaker
 
+[![Live Interactive Demo]([suspicious link removed])]([suspicious link removed])
+
 ### A Zero-Temperature Deterministic Defense Boundary, Anti-Coercion Firewall, and Automated cATO Telemetry Engine for Multi-Agent Systems
 
 [CISA Agentic AI](https://www.cisa.gov)
